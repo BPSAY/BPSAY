@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">Привет! Я BPSAY 👋</h1>
 
-<!--
-**BPSAY/BPSAY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Разносторонний разработчик: создаю проекты, которые помогают решать задачи,
+  и изучаю новые языки программирования.
+</p>
 
-Here are some ideas to get you started:
+<h2 align="center">🛠️ Технологии и инструменты</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,python,go,qt,visualstudio,vscode" alt="C++, C#, Python, Go, Qt, Visual Studio, VS Code" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server%20Management%20Studio-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server Management Studio" />
+</p>
