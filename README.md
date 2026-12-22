@@ -1,14 +1,14 @@
-<h1 align="center">Привет! Я BPSAY 👋</h1>
+<h1 align="center">BPSAY</h1>
 
 <p align="center">
   Разносторонний разработчик: создаю проекты, которые помогают решать задачи,
   и изучаю новые языки программирования.
 </p>
 
-<h2 align="center">🛠️ Технологии и инструменты</h2>
+<h2 align="center">Технологии и инструменты</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,go,qt,visualstudio,vscode" alt="C++, C#, Python, Go, Qt, Visual Studio, VS Code" />
+ <img src="https://skillicons.dev/icons?i=cpp,cs,python,django,go,qt,visualstudio,vscode" alt="C++, C#, Python, Django, Go, Qt, Visual Studio, VS Code" />
 </p>
 
 <p align="center">
